@@ -1,0 +1,7 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1770829824
+::res://scenes/::1770792656
+Level.tscn::PackedScene::-1::1770792656::0::1::::<><><>0<>0<><>::res://scenes/Player.tscn
+Player.tscn::PackedScene::-1::1770792656::0::1::::<><><>0<>0<><>::res://scripts/Player.gd
+::res://scripts/::1770792709
+Player.gd::GDScript::4917932902018290810::1770792656::0::1::::<>CharacterBody2D<><>0<>0<><>::
